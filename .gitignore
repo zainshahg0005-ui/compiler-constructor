@@ -1,0 +1,10 @@
+*.o
+*.obj
+*.exe
+!final_compiler/Zaincompiler_Setup_v2.0.exe
+*.zip
+*.log
+*.tmp
+tests/tmp_cases/
+.DS_Store
+Thumbs.db
