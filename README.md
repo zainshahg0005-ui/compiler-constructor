@@ -21,7 +21,8 @@ A complete multi-pass **C++ subset compiler**, **Basic-Block CFG + Intel x86-64 
 
 Install **Zaincompiler** using the official Windows Setup installer included in this repository:
 
-- **Download & Run**: [`final_compiler/Zaincompiler_Setup_v2.0.exe`](final_compiler/Zaincompiler_Setup_v2.0.exe)
+- **Direct 1-Click Download**: [**Download `Zaincompiler_Setup_v2.0.exe` (Windows Installer)**](https://github.com/zainshahg0005-ui/compiler-constructor/raw/main/final_compiler/Zaincompiler_Setup_v2.0.exe)
+  - *(If you open [`final_compiler/Zaincompiler_Setup_v2.0.exe`](final_compiler/Zaincompiler_Setup_v2.0.exe) in GitHub's file viewer and see "can't show files that are this big right now", click **View raw** or the **Download** button — GitHub shows that message because `.exe` files are binary and cannot be previewed as text.)*
 
 What the Setup installer includes:
 - **Zaincompiler Studio IDE** (`minicpp_ide.exe`) & **CLI Compiler** (`minicpp.exe`)
