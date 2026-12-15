@@ -32,13 +32,21 @@ What the Setup installer includes:
 
 ---
 
-## If Windows Shows a Security Popup (`Windows protected your PC`)
+## If Your Browser or Windows Shows a Security Popup
 
-When opening a newly downloaded `.exe` on Windows 10/11, **Microsoft Defender SmartScreen** may show this dialog because `Zaincompiler_Setup_v2.0.exe` is an independent open-source build without a paid commercial Authenticode certificate:
+Because `Zaincompiler_Setup_v2.0.exe` is an independent open-source build without a paid commercial Authenticode certificate (and newly uploaded to GitHub), Microsoft Edge/Chrome and Windows Defender SmartScreen may show a warning until it accumulates download reputation.
+
+### Step A — If Edge Says `"isn't commonly downloaded"`
+
+![Edge Download SmartScreen Popup](docs/screenshots/edge-download-warning.png)
+
+1. Hover over `Zaincompiler_Setup_v2.0.exe` in the **Downloads** popup in Microsoft Edge and click the **`...` (More actions)** menu (or open `Ctrl+J` -> Downloads).
+2. Click **Keep**.
+3. Click **Show more** -> **Keep anyway** to save the installer. *(In Google Chrome: open `chrome://downloads` and click **Keep** -> **Keep anyway**.)*
+
+### Step B — If Windows Shows `"Windows protected your PC"`
 
 ![Windows Defender SmartScreen Popup](docs/screenshots/smartscreen-warning.jpg)
-
-### How to Install Step-by-Step When This Popup Appears
 
 1. **Click `More info`** (top-left link right under *"Running this app might put your PC at risk."* in the screenshot above).
 2. **Verify the details** shown by Windows (`App: Zaincompiler_Setup_v2.0.exe`), then click **`Run anyway`** at the bottom right.
